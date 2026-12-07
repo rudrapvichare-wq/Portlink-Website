@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PORTLINK</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <nav class="navbar">
+                <a href="#home" class="nav-logo" aria-label="PORTLINK Home">
+                    <img class="logo-image" src="Logo.jpg" alt="PORTLINK logo">
+                </a>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#ports" class="nav-link">Indian Ports</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#delivery" class="nav-link">State-wise Delivery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact Us</a>
+                    </li>
+                </ul>
+                <div class="auth-actions">
+                    <a href="login.html" class="login-btn">Login</a>
+                    <a href="register.html" class="register-btn">Register</a>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <section class="hero" id="home">
+                <div class="hero-content">
+                    <div class="hero-title">
+                        <h1>Imported Globally<br>
+                            <span>Delivered Locally</span>
+                        </h1>
+                        <span class="hero-brand">PORTLINK</span>
+                    </div>
+
+                    <p>
+                        Seamless Transportation of Imported Goods
+                        Across India.
+                    </p>
+                    <a href="#contact" class="hero-btn">BOOK TRANSPORT</a>
+                    <a href="#services" class="outline-btn">EXPLORE SERVICES</a>
+                </div>
+            </section>
+
+            <section class="content-section" id="about">
+                <div class="section-heading">
+                    <span class="section-kicker">About PORTLINK</span>
+                    <h2>Connecting Ports to Every Corner of India</h2>
+                </div>
+                <p class="section-text">
+                    PORTLINK coordinates dependable freight movement from major Indian ports to businesses and customers nationwide.
+                    We combine transparent communication, efficient routing, and reliable delivery support in one streamlined service.
+                </p>
+            </section>
+
+            <section class="content-section services-section" id="services">
+                <div class="section-heading">
+                    <span class="section-kicker">Our Services</span>
+                    <h2>End-to-End Logistics Solutions</h2>
+                </div>
+                <div class="service-grid">
+                    <article class="service-card">
+                        <h3>Port Transportation</h3>
+                        <p>Safe and efficient movement of imported cargo from ports to warehouses and final destinations.</p>
+                    </article>
+                    <article class="service-card" id="ports">
+                        <h3>Indian Port Handling</h3>
+                        <p>Coordinated transport support across major ports including Mumbai, Chennai, Kolkata, and Kochi.</p>
+                    </article>
+                    <article class="service-card" id="delivery">
+                        <h3>State-wise Delivery</h3>
+                        <p>Reliable road transport and delivery across Indian states with scheduled pickup and tracking support.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="content-section contact-section" id="contact">
+                <div class="section-heading">
+                    <span class="section-kicker">Contact Us</span>
+                    <h2>Plan Your Next Shipment</h2>
+                </div>
+                <form class="contact-form" action="#" method="post">
+                    <label>
+                        Name
+                        <input type="text" name="name" placeholder="Your name" required>
+                    </label>
+                    <label>
+                        Email
+                        <input type="email" name="email" placeholder="you@example.com" required>
+                    </label>
+                    <label>
+                        Shipment Details
+                        <textarea name="message" rows="5" placeholder="Tell us your origin, destination, and cargo details" required></textarea>
+                    </label>
+                    <button type="submit" class="hero-btn">SEND REQUEST</button>
+                </form>
+            </section>
+        </main>
+    </body>
+</html>
